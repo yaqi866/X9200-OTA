@@ -1,8 +1,8 @@
 {
-  "version": "3",
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v3.bin",
-  "size": 5278880,
-  "sha256": "8f0bf03d4e3f30885bbfa5e59a85fa0c5a42da4ac3b0a5d7676d6dec5ef54156",
-  "notes": "掌机电话 V3：后台待接、双向语音回执与通话音量优化，请配合安卓 V3 使用"
+  "version": "4",
+  "build": 4,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v4.bin",
+  "size": 5281536,
+  "sha256": "d89a4c1e3bb356843b38a0918029f68e29fdd6f37af4d237fa8f02eb6ceae79d",
+  "notes": "电话 V4：16 kHz 语音、独立音频任务、双麦克风切换，配合安卓 V4 使用"
 }
