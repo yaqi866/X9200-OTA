@@ -1,8 +1,8 @@
 {
-  "version": "12",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v12.bin",
-  "size": 5288192,
-  "sha256": "8903f499697323f1525aec202841bd55bb7e61c640017553cea559682a663435",
-  "notes": "V12 天气单格，日常页可直接看笔记。移除电脑 AI，云端按钮直接发送，细分智谱报错"
+  "version": "13",
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v13.bin",
+  "size": 5292224,
+  "sha256": "fc9208c934104b2990f1c8cbf7e11f9c77da71b64a6753b24be479e16e6f295e",
+  "notes": "V13 相机低内存和黑屏恢复，识图 1305 限次重试，相册笔记移入回收站，便签图标"
 }
