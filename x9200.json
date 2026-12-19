@@ -1,8 +1,8 @@
 {
-  "version": "10",
-  "build": 10,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v10.bin",
-  "size": 5289808,
-  "sha256": "6c4089aa71eee987ff0e55ddecac7965b565ac3acce2e91c30eea7dcf2ecfc6c",
-  "notes": "V10 修复笔记列表闪退和保存，可在结果页重试保存"
+  "version": "12",
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v12.bin",
+  "size": 5288192,
+  "sha256": "8903f499697323f1525aec202841bd55bb7e61c640017553cea559682a663435",
+  "notes": "V12 天气单格，日常页可直接看笔记。移除电脑 AI，云端按钮直接发送，细分智谱报错"
 }
