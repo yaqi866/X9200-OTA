@@ -1,8 +1,8 @@
 {
-  "version": "13",
-  "build": 13,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v13.bin",
-  "size": 5292224,
-  "sha256": "fc9208c934104b2990f1c8cbf7e11f9c77da71b64a6753b24be479e16e6f295e",
-  "notes": "V13 相机低内存和黑屏恢复，识图 1305 限次重试，相册笔记移入回收站，便签图标"
+  "version": "14",
+  "build": 14,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v14.bin",
+  "size": 5294064,
+  "sha256": "e49cfb36418a072887b78acd2de5f1c0040e642fc4a13321961e5a93b33aa75d",
+  "notes": "V14 相机唤醒和无应答恢复，AI 结果和笔记支持上下滑动、翻页及长文分段"
 }
