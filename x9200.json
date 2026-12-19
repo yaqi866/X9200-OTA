@@ -1,8 +1,8 @@
 {
-  "version": "17",
-  "build": 17,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v17.bin",
-  "size": 5296592,
-  "sha256": "39387826c4f16eb347efd6012a129caaab999d51e70778f9179b14c9af155a2f",
-  "notes": "开机改为纯光环动画，保留进度提示与无线网络详情"
+  "version": "18",
+  "build": 18,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v18.bin",
+  "size": 5297088,
+  "sha256": "2b69ec65ba0106c5b95c0753b30b087aea342756acf2b61d87f853f64ab680e9",
+  "notes": "蓝牙列表简化，点设备先看详情，确认后才发起 BLE 连接"
 }
