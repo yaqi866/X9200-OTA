@@ -1,8 +1,8 @@
 {
-  "version": "6",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v6.bin",
-  "size": 5281056,
-  "sha256": "f62cb5021492e68ffea8035a2e7983b6975ca55301e1fe217edbc02d07b0ea28",
-  "notes": "电话 V6 单帧语音，配合手机 V6 使用"
+  "version": "10",
+  "build": 10,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v10.bin",
+  "size": 5289808,
+  "sha256": "6c4089aa71eee987ff0e55ddecac7965b565ac3acce2e91c30eea7dcf2ecfc6c",
+  "notes": "V10 修复笔记列表闪退和保存，可在结果页重试保存"
 }
