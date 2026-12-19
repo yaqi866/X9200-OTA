@@ -1,8 +1,8 @@
 {
-  "version": "19",
-  "build": 19,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v19.bin",
-  "size": 5314736,
-  "sha256": "4fb552a4a9e85cbee2ded840f09cd1a7710bf71a7b96e60c1ee3ecfd356ebac5",
-  "notes": "新增蓝牙媒体遥控、演示翻页和触控鼠标，保留附近设备扫描"
+  "version": "20",
+  "build": 20,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v20.bin",
+  "size": 5315120,
+  "sha256": "d971224cc0584c49a12171bd284aabdcfeffd0505b6c4d5948fab2fea3065f6a",
+  "notes": "优化小智语音播放内存，增加扬声器启动重试和分阶段错误提示"
 }
