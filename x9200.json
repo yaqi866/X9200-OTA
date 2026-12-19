@@ -1,8 +1,8 @@
 {
-  "version": "18",
-  "build": 18,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v18.bin",
-  "size": 5297088,
-  "sha256": "2b69ec65ba0106c5b95c0753b30b087aea342756acf2b61d87f853f64ab680e9",
-  "notes": "蓝牙列表简化，点设备先看详情，确认后才发起 BLE 连接"
+  "version": "19",
+  "build": 19,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v19.bin",
+  "size": 5314736,
+  "sha256": "4fb552a4a9e85cbee2ded840f09cd1a7710bf71a7b96e60c1ee3ecfd356ebac5",
+  "notes": "新增蓝牙媒体遥控、演示翻页和触控鼠标，保留附近设备扫描"
 }
