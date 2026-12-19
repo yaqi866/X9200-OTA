@@ -1,8 +1,8 @@
 {
-  "version": "14",
-  "build": 14,
-  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v14.bin",
-  "size": 5294064,
-  "sha256": "e49cfb36418a072887b78acd2de5f1c0040e642fc4a13321961e5a93b33aa75d",
-  "notes": "V14 相机唤醒和无应答恢复，AI 结果和笔记支持上下滑动、翻页及长文分段"
+  "version": "15",
+  "build": 15,
+  "url": "https://raw.githubusercontent.com/yaqi866/X9200-OTA/main/x9200-v15.bin",
+  "size": 5294832,
+  "sha256": "39009fc15eb6ac8149a479f73207ace06211add7d27e4e18a9dfe70644ddf871",
+  "notes": "V15 优化 Wi-Fi 内存分配和扫描恢复，区分网络队列忙与内存不足"
 }
